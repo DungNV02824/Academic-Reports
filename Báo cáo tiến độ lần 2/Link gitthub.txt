@@ -1,0 +1,2 @@
+Backend code: https://github.com/congsinhv/health_management_backend.git
+Frontend code: https://github.com/congsinhv/health_management_frontend.git
